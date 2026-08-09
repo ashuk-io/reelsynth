@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+user_uploads/
+done.txt
+config.py
+.vscode/
+static/reels/
+env/
